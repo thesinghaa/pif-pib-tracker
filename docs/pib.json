@@ -1,8 +1,46 @@
 {
-  "last_updated": "2026-11-29T23:42:35Z",
-  "last_updated_ist": "30 Nov 2026, 05:12 AM IST",
-  "total": 118,
+  "last_updated": "2026-11-30T05:20:53Z",
+  "last_updated_ist": "30 Nov 2026, 10:50 AM IST",
+  "total": 121,
   "articles": [
+    {
+      "id": "43b50fec36dc464a4712e801641a04fc",
+      "title": "Prime Minister appeals to Members of Parliament across party lines to support greater representation for women as crucial sitting of Parliament commences",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343628",
+      "date": "2026-11-30",
+      "scraped_date": "2026-11-30",
+      "relative_time": "Today",
+      "region": "Delhi",
+      "verticals": [],
+      "primary_vertical": "",
+      "sub_verticals": [],
+      "tier": "drop",
+      "relevance_score": 0,
+      "snippet": "",
+      "full_content": "",
+      "summary": "",
+      "sentiment": "neutral",
+      "section": "other"
+    },
+    {
+      "id": "e9773fc5aa84758aad1c90fd48f4eb07",
+      "title": "Prime Minister shares a Sanskrit Subhashitam underscoring that women are the embodiment of prosperity and must always be respected",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343627",
+      "date": "2026-11-30",
+      "scraped_date": "2026-11-30",
+      "relative_time": "Today",
+      "region": "Delhi",
+      "verticals": [],
+      "primary_vertical": "",
+      "sub_verticals": [],
+      "tier": "drop",
+      "relevance_score": 0,
+      "snippet": "",
+      "full_content": "",
+      "summary": "",
+      "sentiment": "neutral",
+      "section": "other"
+    },
     {
       "id": "2d5fdc091da47cba61249d8c53ed20c8",
       "title": "Raksha Mantri addresses 15th Convocation of Defence Institute of Advanced Technology (DIAT), Pune",
@@ -2253,9 +2291,28 @@
       "summary": "",
       "sentiment": "neutral",
       "section": "other"
+    },
+    {
+      "id": "fa983643bb0dd776a0cee47fd0dcc9c1",
+      "title": "RARI Gangtok to Host CCRAS Abhyudaya Darshan 2026 – Open House on 1st December",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343631",
+      "date": "2026-11-28",
+      "scraped_date": "2026-11-30",
+      "relative_time": "28 Nov",
+      "region": "Gangtok",
+      "verticals": [],
+      "primary_vertical": "",
+      "sub_verticals": [],
+      "tier": "drop",
+      "relevance_score": 0,
+      "snippet": "",
+      "full_content": "",
+      "summary": "",
+      "sentiment": "neutral",
+      "section": "other"
     }
   ],
-  "other_count": 115,
+  "other_count": 118,
   "vertical_counts": {
     "General": 2,
     "CoDED": 0,
@@ -2264,7 +2321,7 @@
     "Corporate_Advisory": 3,
     "Government_Practice": 0
   },
-  "regions_scraped": 21,
+  "regions_scraped": 22,
   "verticals": {
     "General": {
       "label": "General (Cross-Cutting)",
