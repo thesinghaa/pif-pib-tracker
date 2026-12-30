@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-29T19:41:04Z",
-  "last_updated_ist": "30 Dec 2026, 01:11 AM IST",
-  "total": 167,
+  "last_updated": "2026-12-30T01:13:57Z",
+  "last_updated_ist": "30 Dec 2026, 06:43 AM IST",
+  "total": 168,
   "articles": [
     {
       "id": "d1347a0e7fd24cab3b196fa434315b41",
@@ -1587,6 +1587,25 @@
       "scraped_date": "2026-12-30",
       "relative_time": "Yesterday",
       "region": "Raipur",
+      "verticals": [],
+      "primary_vertical": "",
+      "sub_verticals": [],
+      "tier": "drop",
+      "relevance_score": 0,
+      "snippet": "",
+      "full_content": "",
+      "summary": "",
+      "sentiment": "neutral",
+      "section": "other"
+    },
+    {
+      "id": "4ebce408725750a66d582cdf50a97a3c",
+      "title": "Delhi High Court Upholds NHAI's Decision to Debar Non-Performing Contractor",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356581",
+      "date": "2026-12-29",
+      "scraped_date": "2026-12-30",
+      "relative_time": "Yesterday",
+      "region": "Jaipur",
       "verticals": [],
       "primary_vertical": "",
       "sub_verticals": [],
@@ -3213,7 +3232,7 @@
       "section": "other"
     }
   ],
-  "other_count": 152,
+  "other_count": 153,
   "vertical_counts": {
     "General": 5,
     "CoDED": 3,
